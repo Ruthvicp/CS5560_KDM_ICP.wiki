@@ -32,24 +32,26 @@ The sample results of the operation is shown below
 ### OpenIE
 
 We will use the OpenIE code to perform the triplet extraction as shown below
-
+OpenIE takes each sentence of the input file divides the sentence into subject, predicate and object. We find multiple results for a single sentence, but the one triplet set with highest score (1.0) is expected to be relevant.
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/OpenIE_Code.JPG)
 
 Extracted triplets are shown below
-
+ex : (evidence, provides, treatment to rhinitis, 1)
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/OpenIE_Results.JPG)
 
 ### WordNet
 
-From the collected abstracts, we extract the words and then find the synonyms for each word. From this we 
-will be able to relate the words across all the abstracts to find the necessary information for treating seasonal allergies.
+From the collected abstracts, we extract the words. For each word we find the parts of speech and then find the synonyms for each word based on this. From this we will be able to relate the words across all the abstracts to find the necessary information for treating seasonal allergies.
 
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/WordNet_Code.JPG)
+
+Wordnet mostly identifies Noun and noun forms as subject and its object. Where as the verb forms of the words are chosen as the predicates.
 
 Obtained word net results are shown below
 
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/WordNet_Results1.JPG)
 
+ex : Rhinitis -> allergic, alvotis, arteritis, balenitis
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/WordNet_Results2.JPG)
 
 
