@@ -29,5 +29,37 @@ The sample results of the operation is shown below
 
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/Core_NLP_Results.JPG)
 
+### OpenIE
+
+We will use the OpenIE code to perform the triplet extraction as shown below
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/OpenIE_Code.JPG)
+
+Extracted triplets are shown below
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/OpenIE_Results.JPG)
+
+### WordNet
+
+From the collected abstracts, we extract the words and then find the synonyms for each word. From this we 
+will be able to relate the words across all the abstracts to find the necessary information for treating seasonal allergies.
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/WordNet_Code.JPG)
+
+Obtained word net results are shown below
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/WordNet_Results1.JPG)
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/WordNet_Results2.JPG)
+
+
+### Optional Task
+
+Use NCBI –BioNLP and Bioportal API, report the differences and uses of both the Bio-medical Term Extractors.
+I have used only BioNLP to find the term extractors.
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/Bio_NLP_Code.JPG)
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/ICP3/Documentation/Bio_NLP_Results.JPG)
 
 
