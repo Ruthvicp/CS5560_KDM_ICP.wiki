@@ -14,7 +14,6 @@ Now we will be performing the below tasks
 * Part-of-speech (POS) tagger
 * Named entity recognizer (NER)
 * Co-reference resolution system
-* Sentiment Analysis
 * Word Detection
 * Triplet Extraction
 
