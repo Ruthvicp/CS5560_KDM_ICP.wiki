@@ -24,7 +24,7 @@ and record the results
 
 Code snippet is shown below
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Wordnet_code.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/Wordnet_code.JPG)
 
 ### Step 3 -> Filtering valid medical words using BioNLP
 
@@ -33,7 +33,7 @@ Here I have used gene and species to filter the medical words. The word count he
 
 Code snippet is shown below
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/BioNLP_Code.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/BioNLP_Code.JPG)
 
 we can also use the bioportal source code, but it requires an api key key to be generated. I have created an account and generated the key to use the bioportal source code
 
