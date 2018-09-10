@@ -3,6 +3,11 @@
 
 ***
 
+#### Source code : https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1
+#### Video : 
+
+***
+
 ### Objective
 * Report data statistics on the pubmed abstracts
 * Perform basic NLP operation on the abstracts and report the results
