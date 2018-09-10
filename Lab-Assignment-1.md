@@ -9,4 +9,13 @@
 * Perform valid word filtering and valid medical word filtering
 
 ### Step 1 -> Data Collection
-First we manually search for seasonal allergies ontology/abstracts in pubmed. After obtaining 10 proper abstracts note down the pubmed ids. Use the program [RetrieveAbstract3.java](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Source/RetrieveAbstracts3.java) to obtain the abstracts in XML format and then further use [XMLReaderForAbstracts4.java] (https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Source/XMLReaderForAbstracts4.java) to convert to textual data
+First we manually search for seasonal allergies ontology/abstracts in pubmed. After obtaining 10 proper abstracts note down the pubmed ids. Use the program [RetrieveAbstract3.java](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Source/RetrieveAbstracts3.java) to obtain the abstracts in XML format and then further use [XMLReaderForAbstracts4.java] to convert to textual data
+
+### Step 2 -> Filtering valid words using wordnet
+
+From the collected abstracts, we find the valid words using [wordnet] (https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Source/SparkOpenIE_WordNET_LDA/src/main/scala/wordnet/WordNetMain.java) and record the results
+
+### Step 3 -> Filtering valid medical words using BioNLP
+
+we will use [BioNLP] (https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1/Source/NCBO_BioNLP) source code to obtain the stats based on the format : {bioconcepts, gene, species}
+Here I have used gene and species to filter the medical words. The word count here is less than the results obtained using wordnet.
