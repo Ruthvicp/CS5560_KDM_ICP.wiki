@@ -39,4 +39,6 @@ to find the details from each abstract
 
 Obtained results from each abstract are tabulated as given below
 
-!()[https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Abstract12.JPG] 
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Abstract12.JPG)
+
+This process is done for all the abstracts and complete results file can be accessed [here]()
