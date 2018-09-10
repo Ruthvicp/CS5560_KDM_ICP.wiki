@@ -4,7 +4,7 @@
 ***
 
 #### Source code : https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1
-#### Video : 
+#### Video : https://youtu.be/Ppr0yqyYu6s
 
 ***
 
