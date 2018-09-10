@@ -19,5 +19,24 @@ and record the results
 
 ### Step 3 -> Filtering valid medical words using BioNLP
 
-we will use [BioNLP] (https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1/Source/NCBO_BioNLP) source code to obtain the stats based on the format : {bioconcepts, gene, species}
+we will use [BioNLP](https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1/Source/NCBO_BioNLP) source code to obtain the stats based on the format : {bioconcepts, gene, species}
 Here I have used gene and species to filter the medical words. The word count here is less than the results obtained using wordnet.
+
+### General Data Statistics
+
+Obtained results are recorded in the table as shown below
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/General_stat_1.JPG)
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/General_stat_2.JPG)
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/General_stat_3.JPG)
+
+### Step 4 -> Basic NLP operations : Tokenization,Lemmatization,POS etc
+
+For the we will be using [CoreNLP](https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1/Source/Tutorial-2-CoreNLP)
+to find the details from each abstract
+
+Obtained results from each abstract are tabulated as given below
+
+!()[https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Abstract12.JPG] 
