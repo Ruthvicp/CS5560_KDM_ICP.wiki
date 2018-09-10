@@ -22,10 +22,18 @@ First we manually search for seasonal allergies ontology/abstracts in pubmed. Af
 From the collected abstracts, we find the valid words using [WordNet](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Source/SparkOpenIE_WordNET_LDA/src/main/scala/wordnet/WordNetMain.java)
 and record the results
 
+Code snippet is shown below
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Wordnet_code.JPG)
+
 ### Step 3 -> Filtering valid medical words using BioNLP
 
 we will use [BioNLP](https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1/Source/NCBO_BioNLP) source code to obtain the stats based on the format : {bioconcepts, gene, species}
 Here I have used gene and species to filter the medical words. The word count here is less than the results obtained using wordnet.
+
+Code snippet is shown below
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/BioNLP_Code.JPG)
 
 ### General Data Statistics
 
@@ -41,6 +49,10 @@ Obtained results are recorded in the table as shown below
 
 For the we will be using [CoreNLP](https://github.com/Ruthvicp/CS5560_KDM_ICP/tree/master/Lab1/Source/Tutorial-2-CoreNLP)
 to find the details from each abstract
+
+code snippet is given below
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/CoredNlp_code.JPG)
 
 Obtained results from each abstract are tabulated as given below
 
