@@ -35,6 +35,10 @@ Code snippet is shown below
 
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/BioNLP_Code.JPG)
 
+we can also use the bioportal source code, but it requires an api key key to be generated. I have created an account and generated the key to use the bioportal source code
+
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/bioportal_account.JPG)
+
 ### General Data Statistics
 
 Obtained results are recorded in the table as shown below
