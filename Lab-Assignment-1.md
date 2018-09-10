@@ -37,17 +37,17 @@ Code snippet is shown below
 
 we can also use the bioportal source code, but it requires an api key key to be generated. I have created an account and generated the key to use the bioportal source code
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/bioportal_account.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/bioportal_account.JPG)
 
 ### General Data Statistics
 
 Obtained results are recorded in the table as shown below
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/General_stat_1.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/General_stat_1.JPG)
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/General_stat_2.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/General_stat_2.JPG)
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/General_stat_3.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/General_stat_3.JPG)
 
 ### Step 4 -> Basic NLP operations : Tokenization,Lemmatization,POS etc
 
@@ -56,13 +56,13 @@ to find the details from each abstract
 
 code snippet is given below
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/CoredNlp_code.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/CoredNlp_code.JPG)
 
 Obtained results from each abstract are tabulated as given below
 
-![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Abstract12.JPG)
+![](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/Abstract12.JPG)
 
-This process is done for all the abstracts and complete results file can be accessed [here](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Lab1_Results.docx)
+This process is done for all the abstracts and complete results file can be accessed [here](https://github.com/Ruthvicp/CS5560_KDM_ICP/raw/master/Lab1/Documentation/Lab1_Results.docx)
 
 ### Conclusion
 
