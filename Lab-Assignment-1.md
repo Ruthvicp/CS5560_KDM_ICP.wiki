@@ -13,7 +13,8 @@ First we manually search for seasonal allergies ontology/abstracts in pubmed. Af
 
 ### Step 2 -> Filtering valid words using wordnet
 
-From the collected abstracts, we find the valid words using [wordnet] (https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Source/SparkOpenIE_WordNET_LDA/src/main/scala/wordnet/WordNetMain.java) and record the results
+From the collected abstracts, we find the valid words using [WordNet](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Source/SparkOpenIE_WordNET_LDA/src/main/scala/wordnet/WordNetMain.java)
+and record the results
 
 ### Step 3 -> Filtering valid medical words using BioNLP
 
