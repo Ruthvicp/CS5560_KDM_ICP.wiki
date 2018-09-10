@@ -62,4 +62,8 @@ Obtained results from each abstract are tabulated as given below
 
 ![](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Abstract12.JPG)
 
-This process is done for all the abstracts and complete results file can be accessed [here]()
+This process is done for all the abstracts and complete results file can be accessed [here](https://github.com/Ruthvicp/CS5560_KDM_ICP/blob/master/Lab1/Documentation/Lab1_Results.docx)
+
+### Conclusion
+
+The total words obtained by wordnet is higher that the words obtained by the bioNlp and all the abstracts mostly have a common gene/species words such as - allergy, rhinitis, seasonal, histamine.
